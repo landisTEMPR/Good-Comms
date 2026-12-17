@@ -1,1 +1,2 @@
-"# Better-Discord" 
+"# GoodComms"
+
