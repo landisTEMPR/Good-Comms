@@ -1,2 +1,2 @@
-"# GoodComms"
+# GoodComms
 
